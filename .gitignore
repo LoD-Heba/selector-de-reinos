@@ -1,0 +1,7 @@
+# Arte extraido del cliente de cada usuario (propiedad de Blizzard: no se distribuye)
+assets/
+
+# Datos personales de cada usuario
+servidores.txt
+preferencias.txt
+respaldo/

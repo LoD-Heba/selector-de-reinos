@@ -1,0 +1,6 @@
+# Un servidor por linea:  Nombre = direccion[:puerto]
+# Lineas con # se ignoran. El lanzador copia este archivo a servidores.txt la primera vez.
+Warmane     = logon.warmane.com
+Naerzone    = comunidad.naerzone.com
+WoWAura     = usa.wowaura.com:3200
+WoW-Bolivia = logon.wow-bolivia.com
